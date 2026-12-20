@@ -1,0 +1,4500 @@
+{
+  "data": {
+    "playlistV2": {
+      "__typename": "Playlist",
+      "content": {
+        "__typename": "PlaylistItemsPage",
+        "items": [
+          {
+            "addedAt": {
+              "isoString": "2025-06-04T13:51:35Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Josiah Everhart"
+                        },
+                        "uri": "spotify:artist:5ftJyor2jiHUsj63XuAOMz"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e02ae1bc3ff428816247db766c6",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d00004851ae1bc3ff428816247db766c6",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b273ae1bc3ff428816247db766c6",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "2016-01-04T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "VGM Opus 3",
+                  "uri": "spotify:album:5UyiNqAGH46GWRdtOsLP4B"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Josiah Everhart"
+                      },
+                      "uri": "spotify:artist:5ftJyor2jiHUsj63XuAOMz"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 128300
+                },
+                "mediaType": "AUDIO",
+                "name": "Kirby Super Star - Save Hut",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "1237799",
+                "playlistAudioAttributes": {
+                  "bpm": 72.5559,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#ee82d9",
+                      "value": "8B"
+                    },
+                    "key": "C",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 14,
+                "uri": "spotify:track:0YH2v88cf1PluyHRQVQSAQ"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 300000000,
+                    "seconds": 128
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "VGM Opus 3"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "2016-01-04",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:5UyiNqAGH46GWRdtOsLP4B"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Josiah Everhart",
+                        "uri": "spotify:artist:5ftJyor2jiHUsj63XuAOMz"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "Kirby Super Star - Save Hut",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:0YH2v88cf1PluyHRQVQSAQ",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 183,
+                        "green": 193,
+                        "red": 165
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 56,
+                          "green": 64,
+                          "red": 40
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 87,
+                          "green": 96,
+                          "red": 71
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 201,
+                          "green": 212,
+                          "red": 184
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 50,
+                          "green": 58,
+                          "red": 34
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 82,
+                          "green": 91,
+                          "red": 66
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 201,
+                          "green": 212,
+                          "red": 184
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 56,
+                          "green": 64,
+                          "red": 40
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 87,
+                          "green": 96,
+                          "red": 71
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a0ae1bc3ff428816247db766c6"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d5ae1bc3ff428816247db766c6"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab87ae1bc3ff428816247db766c6"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "6b566389642174d2"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-06-11T07:20:37Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "David Numwami"
+                        },
+                        "uri": "spotify:artist:2uKChU7eHSda8R79iR9rel"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e029f789b5d8432440292b80313",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d000048519f789b5d8432440292b80313",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b2739f789b5d8432440292b80313",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "2021-06-18T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "Numwami World",
+                  "uri": "spotify:album:5sjqdZjQaVwJqtFCe4kUPd"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "David Numwami"
+                      },
+                      "uri": "spotify:artist:2uKChU7eHSda8R79iR9rel"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 213755
+                },
+                "mediaType": "AUDIO",
+                "name": "Thema",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "158956",
+                "playlistAudioAttributes": {
+                  "bpm": {
+                    "source": "92.0",
+                    "parsedValue": 92
+                  },
+                  "key": {
+                    "camelotKey": {
+                      "color": "#cb90ff",
+                      "value": "9B"
+                    },
+                    "key": "G",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 5,
+                "uri": "spotify:track:3Lh6b7GSIQ0GwpJQyL2hUg"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 755000000,
+                    "seconds": 213
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "Numwami World"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "2021-06-18",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:5sjqdZjQaVwJqtFCe4kUPd"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "David Numwami",
+                        "uri": "spotify:artist:2uKChU7eHSda8R79iR9rel"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "Thema",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:3Lh6b7GSIQ0GwpJQyL2hUg",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 255,
+                        "green": 193,
+                        "red": 119
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 163,
+                          "green": 79,
+                          "red": 0
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 122,
+                          "green": 41,
+                          "red": 0
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 211,
+                          "red": 157
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 125,
+                          "green": 43,
+                          "red": 0
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 166,
+                          "green": 81,
+                          "red": 36
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 211,
+                          "red": 157
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 208,
+                          "green": 120,
+                          "red": 0
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 175,
+                          "green": 89,
+                          "red": 0
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a09f789b5d8432440292b80313"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d59f789b5d8432440292b80313"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab879f789b5d8432440292b80313"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "7d68418e5887a05f"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-06-17T07:27:39Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Jamal Green"
+                        },
+                        "uri": "spotify:artist:50jTMgIPZrjKFgHbCvoeRt"
+                      },
+                      {
+                        "profile": {
+                          "name": "Launchable Socks"
+                        },
+                        "uri": "spotify:artist:33em1jtdQbEvQNxOpq64l0"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e023fbc4aead9aa9fd96f30d0e0",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d000048513fbc4aead9aa9fd96f30d0e0",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b2733fbc4aead9aa9fd96f30d0e0",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "2021-09-17T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "TOEM (Original Game Soundtrack)",
+                  "uri": "spotify:album:6FG6YpoI9cdJCvVHIlSkgZ"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Launchable Socks"
+                      },
+                      "uri": "spotify:artist:33em1jtdQbEvQNxOpq64l0"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 224430
+                },
+                "mediaType": "AUDIO",
+                "name": "On The Hour",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "232874",
+                "playlistAudioAttributes": {
+                  "bpm": 144.997,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#cb90ff",
+                      "value": "9B"
+                    },
+                    "key": "G",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 16,
+                "uri": "spotify:track:0zVnLYm39hEpKL95MD67md"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 430000000,
+                    "seconds": 224
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "TOEM (Original Game Soundtrack)"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "2021-09-17",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:6FG6YpoI9cdJCvVHIlSkgZ"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Launchable Socks",
+                        "uri": "spotify:artist:33em1jtdQbEvQNxOpq64l0"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "On The Hour",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:0zVnLYm39hEpKL95MD67md",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 187,
+                        "green": 187,
+                        "red": 187
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 83,
+                          "green": 83,
+                          "red": 83
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 51,
+                          "green": 51,
+                          "red": 51
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 205,
+                          "green": 205,
+                          "red": 205
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 53,
+                          "green": 53,
+                          "red": 53
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 86,
+                          "green": 86,
+                          "red": 86
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 205,
+                          "green": 205,
+                          "red": 205
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 83,
+                          "green": 83,
+                          "red": 83
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 51,
+                          "green": 51,
+                          "red": 51
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a03fbc4aead9aa9fd96f30d0e0"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d53fbc4aead9aa9fd96f30d0e0"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab873fbc4aead9aa9fd96f30d0e0"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "201dc0586d73b6b6"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-07-01T13:36:32Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Rosentwig"
+                        },
+                        "uri": "spotify:artist:3RvDvs8u3A7qVJjkG6NoPb"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e025d0a194e612eb4d2ce6dc2cd",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d000048515d0a194e612eb4d2ce6dc2cd",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b2735d0a194e612eb4d2ce6dc2cd",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "2020-01-07T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "A New World",
+                  "uri": "spotify:album:3r6RU10ry6Gbsy8SUpKp0V"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Rosentwig"
+                      },
+                      "uri": "spotify:artist:3RvDvs8u3A7qVJjkG6NoPb"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 154629
+                },
+                "mediaType": "AUDIO",
+                "name": "Moonwake",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "147715",
+                "playlistAudioAttributes": {
+                  "bpm": 116.132,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#04ebeb",
+                      "value": "12B"
+                    },
+                    "key": "E",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 3,
+                "uri": "spotify:track:7kwoyoEYa5gCLuripO8RpO"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 629000000,
+                    "seconds": 154
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "A New World"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "2020-01-07",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:3r6RU10ry6Gbsy8SUpKp0V"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Rosentwig",
+                        "uri": "spotify:artist:3RvDvs8u3A7qVJjkG6NoPb"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "Moonwake",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:7kwoyoEYa5gCLuripO8RpO",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 146,
+                        "green": 164,
+                        "red": 251
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 44,
+                          "green": 59,
+                          "red": 134
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 8,
+                          "green": 21,
+                          "red": 94
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 173,
+                          "green": 190,
+                          "red": 255
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 11,
+                          "green": 24,
+                          "red": 97
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 47,
+                          "green": 62,
+                          "red": 138
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 173,
+                          "green": 190,
+                          "red": 255
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 80,
+                          "green": 96,
+                          "red": 176
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 53,
+                          "green": 68,
+                          "red": 145
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a05d0a194e612eb4d2ce6dc2cd"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d55d0a194e612eb4d2ce6dc2cd"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab875d0a194e612eb4d2ce6dc2cd"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "b2da0373deaba524"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-07-01T15:08:11Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Andreas Vollenweider"
+                        },
+                        "uri": "spotify:artist:7MynOMOTsGz8NFcPUImWAp"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e027b32a310183148ee01f9cdf7",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d000048517b32a310183148ee01f9cdf7",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b2737b32a310183148ee01f9cdf7",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "1982-11-01T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "Caverna Magica (...Under The Tree - In The Cave...)",
+                  "uri": "spotify:album:6RL8XkIxNFhMEwXeiNepu4"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Andreas Vollenweider"
+                      },
+                      "uri": "spotify:artist:7MynOMOTsGz8NFcPUImWAp"
+                    },
+                    {
+                      "profile": {
+                        "name": "Walter Keiser"
+                      },
+                      "uri": "spotify:artist:3LfEGh0Nwxa7mJ79Q1kTkX"
+                    },
+                    {
+                      "profile": {
+                        "name": "Pedro Haldemann"
+                      },
+                      "uri": "spotify:artist:5hvDMqDnlZLm5opdeqgkE2"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 255492
+                },
+                "mediaType": "AUDIO",
+                "name": "Geastrum Coronatum",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "1078037",
+                "playlistAudioAttributes": {
+                  "bpm": 126.939,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#e7d9a3",
+                      "value": "4A"
+                    },
+                    "key": "F",
+                    "mode": "MODE_MINOR"
+                  }
+                },
+                "trackNumber": 9,
+                "uri": "spotify:track:0OmQGvfbwzpVOh96kQCL53"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 492000000,
+                    "seconds": 255
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "Caverna Magica (...Under The Tree - In The Cave...)"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "1982-11-01",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:6RL8XkIxNFhMEwXeiNepu4"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Andreas Vollenweider",
+                        "uri": "spotify:artist:7MynOMOTsGz8NFcPUImWAp"
+                      },
+                      {
+                        "name": "Walter Keiser",
+                        "uri": "spotify:artist:3LfEGh0Nwxa7mJ79Q1kTkX"
+                      },
+                      {
+                        "name": "Pedro Haldemann",
+                        "uri": "spotify:artist:5hvDMqDnlZLm5opdeqgkE2"
+                      }
+                    ],
+                    "totalCount": 3
+                  },
+                  "description": "",
+                  "name": "Geastrum Coronatum",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:0OmQGvfbwzpVOh96kQCL53",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 117,
+                        "green": 164,
+                        "red": 255
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 0,
+                          "green": 50,
+                          "red": 144
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 0,
+                          "green": 11,
+                          "red": 96
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 157,
+                          "green": 191,
+                          "red": 255
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 0,
+                          "green": 13,
+                          "red": 100
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 40,
+                          "green": 56,
+                          "red": 144
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 157,
+                          "green": 191,
+                          "red": 255
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 16,
+                          "green": 72,
+                          "red": 168
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 0,
+                          "green": 38,
+                          "red": 132
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a07b32a310183148ee01f9cdf7"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d57b32a310183148ee01f9cdf7"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab877b32a310183148ee01f9cdf7"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "adf5dca53bfbaab9"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-07-08T12:43:11Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Robert Downey Jr."
+                        },
+                        "uri": "spotify:artist:2mj5iibIywO5Vygsn64Z3e"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e0267082f33cfb565df263781f8",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d0000485167082f33cfb565df263781f8",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b27367082f33cfb565df263781f8",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "2004-11-23T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "The Futurist",
+                  "uri": "spotify:album:49NKZopI1JLOPyVQlfHRkK"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Mark Hudson"
+                      },
+                      "uri": "spotify:artist:1JGg2yE4iUoDm6qReghrzj"
+                    },
+                    {
+                      "profile": {
+                        "name": "Robert Downey Jr."
+                      },
+                      "uri": "spotify:artist:2mj5iibIywO5Vygsn64Z3e"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 312200
+                },
+                "mediaType": "AUDIO",
+                "name": "Broken",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "672633",
+                "playlistAudioAttributes": {
+                  "bpm": 109.721,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#cb90ff",
+                      "value": "9B"
+                    },
+                    "key": "G",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 2,
+                "uri": "spotify:track:7s6qNSLYnhAU0uCVZNHEf7"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 200000000,
+                    "seconds": 312
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "The Futurist"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "2004-11-23",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:49NKZopI1JLOPyVQlfHRkK"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Mark Hudson",
+                        "uri": "spotify:artist:1JGg2yE4iUoDm6qReghrzj"
+                      },
+                      {
+                        "name": "Robert Downey Jr.",
+                        "uri": "spotify:artist:2mj5iibIywO5Vygsn64Z3e"
+                      }
+                    ],
+                    "totalCount": 2
+                  },
+                  "description": "",
+                  "name": "Broken",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:7s6qNSLYnhAU0uCVZNHEf7",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 146,
+                        "green": 187,
+                        "red": 196
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 46,
+                          "green": 83,
+                          "red": 91
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 12,
+                          "green": 51,
+                          "red": 58
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 164,
+                          "green": 206,
+                          "red": 214
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 14,
+                          "green": 53,
+                          "red": 61
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 48,
+                          "green": 86,
+                          "red": 94
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 164,
+                          "green": 206,
+                          "red": 214
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 112,
+                          "green": 152,
+                          "red": 160
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 88,
+                          "green": 127,
+                          "red": 135
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a067082f33cfb565df263781f8"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d567082f33cfb565df263781f8"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab8767082f33cfb565df263781f8"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "ca690865d4d7cd59"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-07-06T12:15:04Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Multi-interprètes"
+                        },
+                        "uri": "spotify:artist:0LyfQWJT6nXafLPZqxe9Of"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e02accb2eba2406b9b7e07da8ae",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d00004851accb2eba2406b9b7e07da8ae",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b273accb2eba2406b9b7e07da8ae",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "1996-01-02T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "Astérix au cinéma (Bande originale des films)",
+                  "uri": "spotify:album:2cJkaVfqYC2OTbYmBGLEQL"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Gérard Calvi"
+                      },
+                      "uri": "spotify:artist:1LXWObRbNUyx95ljauiGp6"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 151733
+                },
+                "mediaType": "AUDIO",
+                "name": "Les 12 travaux d'Astérix: L'île du plaisir",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "272297",
+                "playlistAudioAttributes": {
+                  "bpm": 137.72177124023438,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#ff8893",
+                      "value": "6B"
+                    },
+                    "key": "A#",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 11,
+                "uri": "spotify:track:2eshfGjJdJKyNiUpwbxAP3"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 733000000,
+                    "seconds": 151
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "Astérix au cinéma (Bande originale des films)"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "1996-01-02",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:2cJkaVfqYC2OTbYmBGLEQL"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Gérard Calvi",
+                        "uri": "spotify:artist:1LXWObRbNUyx95ljauiGp6"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "Les 12 travaux d'Astérix: L'île du plaisir",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:2eshfGjJdJKyNiUpwbxAP3",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 147,
+                        "green": 162,
+                        "red": 255
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 0,
+                          "green": 0,
+                          "red": 159
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 0,
+                          "green": 0,
+                          "red": 97
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 178,
+                          "green": 190,
+                          "red": 255
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 0,
+                          "green": 0,
+                          "red": 101
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 41,
+                          "green": 52,
+                          "red": 147
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 178,
+                          "green": 190,
+                          "red": 255
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 16,
+                          "green": 16,
+                          "red": 224
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 0,
+                          "green": 0,
+                          "red": 173
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000075a0accb2eba2406b9b7e07da8ae"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000090d5accb2eba2406b9b7e07da8ae"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000ab87accb2eba2406b9b7e07da8ae"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "81094be9b3e8a35b"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-07-08T12:54:12Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Robert Downey Jr."
+                        },
+                        "uri": "spotify:artist:2mj5iibIywO5Vygsn64Z3e"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e0267082f33cfb565df263781f8",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d0000485167082f33cfb565df263781f8",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b27367082f33cfb565df263781f8",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "2004-11-23T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "The Futurist",
+                  "uri": "spotify:album:49NKZopI1JLOPyVQlfHRkK"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Robert Downey Jr."
+                      },
+                      "uri": "spotify:artist:2mj5iibIywO5Vygsn64Z3e"
+                    },
+                    {
+                      "profile": {
+                        "name": "Mark Hudson"
+                      },
+                      "uri": "spotify:artist:1JGg2yE4iUoDm6qReghrzj"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 300160
+                },
+                "mediaType": "AUDIO",
+                "name": "The Futurist",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "458452",
+                "playlistAudioAttributes": {
+                  "bpm": {
+                    "source": "100.0",
+                    "parsedValue": 100
+                  },
+                  "key": {
+                    "camelotKey": {
+                      "color": "#a0b6ff",
+                      "value": "10B"
+                    },
+                    "key": "D",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 4,
+                "uri": "spotify:track:5Fc26pHTsk4mMPGpO70WMU"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 160000000,
+                    "seconds": 300
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "The Futurist"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "2004-11-23",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:49NKZopI1JLOPyVQlfHRkK"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Robert Downey Jr.",
+                        "uri": "spotify:artist:2mj5iibIywO5Vygsn64Z3e"
+                      },
+                      {
+                        "name": "Mark Hudson",
+                        "uri": "spotify:artist:1JGg2yE4iUoDm6qReghrzj"
+                      }
+                    ],
+                    "totalCount": 2
+                  },
+                  "description": "",
+                  "name": "The Futurist",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:5Fc26pHTsk4mMPGpO70WMU",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 146,
+                        "green": 187,
+                        "red": 196
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 46,
+                          "green": 83,
+                          "red": 91
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 12,
+                          "green": 51,
+                          "red": 58
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 164,
+                          "green": 206,
+                          "red": 214
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 14,
+                          "green": 53,
+                          "red": 61
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 48,
+                          "green": 86,
+                          "red": 94
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 164,
+                          "green": 206,
+                          "red": 214
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 112,
+                          "green": 152,
+                          "red": 160
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 88,
+                          "green": 127,
+                          "red": 135
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a067082f33cfb565df263781f8"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d567082f33cfb565df263781f8"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab8767082f33cfb565df263781f8"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "7af9bed4b969c167"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-07-08T13:12:57Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Robert Downey Jr."
+                        },
+                        "uri": "spotify:artist:2mj5iibIywO5Vygsn64Z3e"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e0267082f33cfb565df263781f8",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d0000485167082f33cfb565df263781f8",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b27367082f33cfb565df263781f8",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "2004-11-23T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "The Futurist",
+                  "uri": "spotify:album:49NKZopI1JLOPyVQlfHRkK"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Robert Downey Jr."
+                      },
+                      "uri": "spotify:artist:2mj5iibIywO5Vygsn64Z3e"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 239333
+                },
+                "mediaType": "AUDIO",
+                "name": "Details",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "318736",
+                "playlistAudioAttributes": {
+                  "bpm": 73.77564239501953,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#ff80b4",
+                      "value": "7B"
+                    },
+                    "key": "F",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 8,
+                "uri": "spotify:track:1zjvqMRXHlSIXJZkglRLRW"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 333000000,
+                    "seconds": 239
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "The Futurist"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "2004-11-23",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:49NKZopI1JLOPyVQlfHRkK"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Robert Downey Jr.",
+                        "uri": "spotify:artist:2mj5iibIywO5Vygsn64Z3e"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "Details",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:1zjvqMRXHlSIXJZkglRLRW",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 146,
+                        "green": 187,
+                        "red": 196
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 46,
+                          "green": 83,
+                          "red": 91
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 12,
+                          "green": 51,
+                          "red": 58
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 164,
+                          "green": 206,
+                          "red": 214
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 14,
+                          "green": 53,
+                          "red": 61
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 48,
+                          "green": 86,
+                          "red": 94
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 164,
+                          "green": 206,
+                          "red": 214
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 112,
+                          "green": 152,
+                          "red": 160
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 88,
+                          "green": 127,
+                          "red": 135
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a067082f33cfb565df263781f8"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d567082f33cfb565df263781f8"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab8767082f33cfb565df263781f8"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "ba4069be44da5ef7"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-08-19T07:50:08Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Christopher Cross"
+                        },
+                        "uri": "spotify:artist:695W5F2Ih8dYahLdjVOIoH"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e0230b2be1b59f27ee3527fe643",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d0000485130b2be1b59f27ee3527fe643",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b27330b2be1b59f27ee3527fe643",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "1979-01-01T00:00:00Z",
+                    "precision": "YEAR"
+                  },
+                  "name": "Christopher Cross",
+                  "uri": "spotify:album:2m2nl8cBT7bEgIA6LLmgah"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Christopher Cross"
+                      },
+                      "uri": "spotify:artist:695W5F2Ih8dYahLdjVOIoH"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 256146
+                },
+                "mediaType": "AUDIO",
+                "name": "Sailing",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "446186141",
+                "playlistAudioAttributes": {
+                  "bpm": 75.0059,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#56d9f8",
+                      "value": "11B"
+                    },
+                    "key": "A",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 8,
+                "uri": "spotify:track:6Hu6dzwlvoyg3zBUC8k4BK"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 146000000,
+                    "seconds": 256
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "Christopher Cross"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "1979",
+                        "precision": "YEAR"
+                      }
+                    },
+                    "uri": "spotify:album:2m2nl8cBT7bEgIA6LLmgah"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Christopher Cross",
+                        "uri": "spotify:artist:695W5F2Ih8dYahLdjVOIoH"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "Sailing",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:6Hu6dzwlvoyg3zBUC8k4BK",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 238,
+                        "green": 196,
+                        "red": 117
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 125,
+                          "green": 88,
+                          "red": 0
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 86,
+                          "green": 52,
+                          "red": 0
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 215,
+                          "red": 136
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 90,
+                          "green": 54,
+                          "red": 0
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 127,
+                          "green": 89,
+                          "red": 41
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 215,
+                          "red": 136
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 176,
+                          "green": 136,
+                          "red": 56
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 147,
+                          "green": 109,
+                          "red": 20
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000075a030b2be1b59f27ee3527fe643"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000090d530b2be1b59f27ee3527fe643"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000ab8730b2be1b59f27ee3527fe643"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "bfe5cacaac9e0bae"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-08-19T07:59:23Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "The Alan Parsons Project"
+                        },
+                        "uri": "spotify:artist:2m62cc253Xvd9qYQ8d2X3d"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e028c5a6302666a7f69a8ded468",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d000048518c5a6302666a7f69a8ded468",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b2738c5a6302666a7f69a8ded468",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "1982-06-01T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "Eye In The Sky",
+                  "uri": "spotify:album:71Y6kburF8k1qyHycovHy8"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "The Alan Parsons Project"
+                      },
+                      "uri": "spotify:artist:2m62cc253Xvd9qYQ8d2X3d"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 284826
+                },
+                "mediaType": "AUDIO",
+                "name": "Eye In The Sky",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "449151192",
+                "playlistAudioAttributes": {
+                  "bpm": 111.748,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#a0b6ff",
+                      "value": "10B"
+                    },
+                    "key": "D",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 2,
+                "uri": "spotify:track:2sIbHjfJ3nbMXNz4w03fWv"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 826000000,
+                    "seconds": 284
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "Eye In The Sky"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "1982-06-01",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:71Y6kburF8k1qyHycovHy8"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "The Alan Parsons Project",
+                        "uri": "spotify:artist:2m62cc253Xvd9qYQ8d2X3d"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "Eye In The Sky",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:2sIbHjfJ3nbMXNz4w03fWv",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 190,
+                        "green": 198,
+                        "red": 134
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 86,
+                          "green": 92,
+                          "red": 24
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 51,
+                          "green": 57,
+                          "red": 0
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 209,
+                          "green": 217,
+                          "red": 153
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 54,
+                          "green": 59,
+                          "red": 0
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 88,
+                          "green": 94,
+                          "red": 43
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 209,
+                          "green": 217,
+                          "red": 153
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 156,
+                          "green": 164,
+                          "red": 101
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 132,
+                          "green": 139,
+                          "red": 76
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a08c5a6302666a7f69a8ded468"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d58c5a6302666a7f69a8ded468"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab878c5a6302666a7f69a8ded468"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "bafe64e4c6dc533a"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-08-19T07:59:55Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Player"
+                        },
+                        "uri": "spotify:artist:0fgtHVpOPfXb07S8Jx443z"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e0281eae9a98487ae512df29469",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d0000485181eae9a98487ae512df29469",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b27381eae9a98487ae512df29469",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "1977-09-01T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "Player",
+                  "uri": "spotify:album:1uZ7slfpVTucDk922Btj5B"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "Player"
+                      },
+                      "uri": "spotify:artist:0fgtHVpOPfXb07S8Jx443z"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 1
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 255845
+                },
+                "mediaType": "AUDIO",
+                "name": "Baby Come Back",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "465049127",
+                "playlistAudioAttributes": {
+                  "bpm": 78.0289,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#fec0a3",
+                      "value": "5A"
+                    },
+                    "key": "C",
+                    "mode": "MODE_MINOR"
+                  }
+                },
+                "trackNumber": 2,
+                "uri": "spotify:track:41sGGCCoHI2GLV9qadX80A"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 845000000,
+                    "seconds": 255
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_VIDEO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "Player"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "1977-09-01",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:1uZ7slfpVTucDk922Btj5B"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "Player",
+                        "uri": "spotify:artist:0fgtHVpOPfXb07S8Jx443z"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "Baby Come Back",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:41sGGCCoHI2GLV9qadX80A",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": {
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 360,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab6742d3000052b6629203cba03004e838ee970b"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 720,
+                            "maxWidth": 1280,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab6742d3000053b6629203cba03004e838ee970b"
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 228,
+                        "green": 186,
+                        "red": 172
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 64,
+                          "green": 32,
+                          "red": 24
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 110,
+                          "green": 74,
+                          "red": 64
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 247,
+                          "green": 205,
+                          "red": 191
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 64,
+                          "green": 32,
+                          "red": 24
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 110,
+                          "green": 74,
+                          "red": 64
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 247,
+                          "green": 205,
+                          "red": 191
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 64,
+                          "green": 32,
+                          "red": 24
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 110,
+                          "green": 74,
+                          "red": 64
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000075a081eae9a98487ae512df29469"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d000090d581eae9a98487ae512df29469"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d0000ab8781eae9a98487ae512df29469"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "0ae84869d789cf78"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-09-15T05:54:58Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Multi-interprètes"
+                        },
+                        "uri": "spotify:artist:0LyfQWJT6nXafLPZqxe9Of"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e025c496da3475d9ebc56e338ee",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d000048515c496da3475d9ebc56e338ee",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b2735c496da3475d9ebc56e338ee",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "2019-07-05T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "Télé 80 et 90",
+                  "uri": "spotify:album:7ySJW6TNRanodoRlNz443z"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "The South Bay Groovy System"
+                      },
+                      "uri": "spotify:artist:7e7AAj1riQ2rMrfTIiBYfw"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 94792
+                },
+                "mediaType": "AUDIO",
+                "name": "La croisière s'amuse",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "1932665",
+                "playlistAudioAttributes": {
+                  "bpm": 118.133,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#deca73",
+                      "value": "4B"
+                    },
+                    "key": "G#",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 28,
+                "uri": "spotify:track:4la6hlXxGdbpzVHiJBxPJc"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 792000000,
+                    "seconds": 94
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "Télé 80 et 90"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "2019-07-05",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:7ySJW6TNRanodoRlNz443z"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "The South Bay Groovy System",
+                        "uri": "spotify:artist:7e7AAj1riQ2rMrfTIiBYfw"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "La croisière s'amuse",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:4la6hlXxGdbpzVHiJBxPJc",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 249,
+                        "green": 184,
+                        "red": 170
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 120,
+                          "green": 64,
+                          "red": 56
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 67,
+                          "green": 15,
+                          "red": 15
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 204,
+                          "red": 190
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 102,
+                          "green": 47,
+                          "red": 41
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 139,
+                          "green": 82,
+                          "red": 72
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 204,
+                          "red": 190
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 120,
+                          "green": 64,
+                          "red": 56
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 67,
+                          "green": 15,
+                          "red": 15
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a05c496da3475d9ebc56e338ee"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d55c496da3475d9ebc56e338ee"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab875c496da3475d9ebc56e338ee"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "7417397958bbab0d"
+          },
+          {
+            "addedAt": {
+              "isoString": "2025-09-15T05:56:33Z"
+            },
+            "addedBy": {
+              "data": {
+                "__typename": "User",
+                "avatar": {
+                  "sources": [
+                    {
+                      "height": 64,
+                      "url": "https://i.scdn.co/image/ab67757000003b820555c94a8dc913f7850e6bd9",
+                      "width": 64
+                    },
+                    {
+                      "height": 300,
+                      "url": "https://i.scdn.co/image/ab6775700000ee850555c94a8dc913f7850e6bd9",
+                      "width": 300
+                    }
+                  ]
+                },
+                "name": "Bludwarf",
+                "socialHandle": null,
+                "uri": "spotify:user:bludwarf",
+                "username": "bludwarf"
+              }
+            },
+            "attributes": [],
+            "itemV2": {
+              "__typename": "TrackResponseWrapper",
+              "data": {
+                "__typename": "Track",
+                "albumOfTrack": {
+                  "artists": {
+                    "items": [
+                      {
+                        "profile": {
+                          "name": "Multi-interprètes"
+                        },
+                        "uri": "spotify:artist:0LyfQWJT6nXafLPZqxe9Of"
+                      }
+                    ]
+                  },
+                  "coverArt": {
+                    "sources": [
+                      {
+                        "height": 300,
+                        "url": "https://i.scdn.co/image/ab67616d00001e025c496da3475d9ebc56e338ee",
+                        "width": 300
+                      },
+                      {
+                        "height": 64,
+                        "url": "https://i.scdn.co/image/ab67616d000048515c496da3475d9ebc56e338ee",
+                        "width": 64
+                      },
+                      {
+                        "height": 640,
+                        "url": "https://i.scdn.co/image/ab67616d0000b2735c496da3475d9ebc56e338ee",
+                        "width": 640
+                      }
+                    ]
+                  },
+                  "date": {
+                    "isoString": "2019-07-05T00:00:00Z",
+                    "precision": "DAY"
+                  },
+                  "name": "Télé 80 et 90",
+                  "uri": "spotify:album:7ySJW6TNRanodoRlNz443z"
+                },
+                "artists": {
+                  "items": [
+                    {
+                      "profile": {
+                        "name": "The Hollywood Prime Time Orchestra"
+                      },
+                      "uri": "spotify:artist:6JK835Cc0wdvWNVDsfrpE2"
+                    }
+                  ]
+                },
+                "associationsV3": {
+                  "audioAssociations": {
+                    "__typename": "TrackAudioAssociationPage",
+                    "items": []
+                  },
+                  "videoAssociations": {
+                    "totalCount": 0
+                  }
+                },
+                "contentRating": {
+                  "label": "NONE"
+                },
+                "discNumber": 1,
+                "trackDuration": {
+                  "totalMilliseconds": 54491
+                },
+                "mediaType": "AUDIO",
+                "name": "La petite maison dans la prairie",
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "playcount": "1112547",
+                "playlistAudioAttributes": {
+                  "bpm": 114.572,
+                  "key": {
+                    "camelotKey": {
+                      "color": "#cb90ff",
+                      "value": "9B"
+                    },
+                    "key": "G",
+                    "mode": "MODE_MAJOR"
+                  }
+                },
+                "trackNumber": 36,
+                "uri": "spotify:track:09njhryQvhX0qyC7RURrEc"
+              }
+            },
+            "itemV3": {
+              "__typename": "EntityResponseWrapper",
+              "data": {
+                "__typename": "Entity",
+                "consumptionExperienceTrait": {
+                  "__typename": "ConsumptionExperienceTrait",
+                  "contentRatings": [],
+                  "duration": {
+                    "nanoSeconds": 491000000,
+                    "seconds": 54
+                  },
+                  "formats": [
+                    "FORMAT_AUDIO",
+                    "FORMAT_LOSSLESS"
+                  ]
+                },
+                "contentExperienceTrait": {
+                  "__typename": "ContentExperienceTrait",
+                  "contentExperience": "CONTENT_EXPERIENCE_MUSIC"
+                },
+                "entityTypeTrait": {
+                  "__typename": "EntityTypeTrait",
+                  "type": "ENTITY_TYPE_TRACK"
+                },
+                "identityTrait": {
+                  "__typename": "IdentityTrait",
+                  "contentHierarchyParent": {
+                    "__typename": "Entity",
+                    "identityTrait": {
+                      "__typename": "IdentityTrait",
+                      "name": "Télé 80 et 90"
+                    },
+                    "publishingMetadataTrait": {
+                      "__typename": "PublishingMetadataTrait",
+                      "firstPublishedAt": {
+                        "isoString": "2019-07-05",
+                        "precision": "DAY"
+                      }
+                    },
+                    "uri": "spotify:album:7ySJW6TNRanodoRlNz443z"
+                  },
+                  "contributors": {
+                    "items": [
+                      {
+                        "name": "The Hollywood Prime Time Orchestra",
+                        "uri": "spotify:artist:6JK835Cc0wdvWNVDsfrpE2"
+                      }
+                    ],
+                    "totalCount": 1
+                  },
+                  "description": "",
+                  "name": "La petite maison dans la prairie",
+                  "type": "Titre"
+                },
+                "playability": {
+                  "playable": true,
+                  "reason": "PLAYABLE"
+                },
+                "uri": "spotify:track:09njhryQvhX0qyC7RURrEc",
+                "visualIdentityTrait": {
+                  "__typename": "VisualIdentityTrait",
+                  "sixteenByNineCoverImage": null,
+                  "squareCoverImage": {
+                    "extractedColorSet": {
+                      "encoreBaseSetTextColor": {
+                        "alpha": 255,
+                        "blue": 249,
+                        "green": 184,
+                        "red": 170
+                      },
+                      "highContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 120,
+                          "green": 64,
+                          "red": 56
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 67,
+                          "green": 15,
+                          "red": 15
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 204,
+                          "red": 190
+                        }
+                      },
+                      "higherContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 102,
+                          "green": 47,
+                          "red": 41
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 139,
+                          "green": 82,
+                          "red": 72
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 96,
+                          "green": 215,
+                          "red": 30
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 204,
+                          "red": 190
+                        }
+                      },
+                      "minContrast": {
+                        "backgroundBase": {
+                          "alpha": 255,
+                          "blue": 120,
+                          "green": 64,
+                          "red": 56
+                        },
+                        "backgroundTintedBase": {
+                          "alpha": 255,
+                          "blue": 67,
+                          "green": 15,
+                          "red": 15
+                        },
+                        "textBase": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textBrightAccent": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        },
+                        "textSubdued": {
+                          "alpha": 255,
+                          "blue": 255,
+                          "green": 255,
+                          "red": 255
+                        }
+                      }
+                    },
+                    "image": {
+                      "data": {
+                        "__typename": "ImageV2",
+                        "sources": [
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 640,
+                            "maxWidth": 640,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000075a05c496da3475d9ebc56e338ee"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 64,
+                            "maxWidth": 64,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d000090d55c496da3475d9ebc56e338ee"
+                          },
+                          {
+                            "imageFormat": "WEBP",
+                            "maxHeight": 300,
+                            "maxWidth": 300,
+                            "url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000ab875c496da3475d9ebc56e338ee"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "uid": "764ec06afd240477"
+          }
+        ],
+        "pagingInfo": {
+          "limit": 50,
+          "offset": 125
+        },
+        "totalCount": 139
+      }
+    }
+  }
+}
