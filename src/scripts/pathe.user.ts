@@ -8,6 +8,8 @@
 // Les films sont chargés au démarrage
 // Les séances sont chargés (async) lorsqu'un film est visible
 
+import {fetchShowtimesOf, getShowId, ShowtimeJson} from "../lib/pathe/showtime";
+
 const filmDivList = document.querySelectorAll('[class="tw:group"]');
 
 (async function main() {
@@ -57,44 +59,6 @@ input[type="range"] {
     });
 })();
 
-function getShowId(filmDiv: Element): string {
-    const link = filmDiv.querySelector("h2").parentElement as HTMLAnchorElement;
-    return link.href.substring(link.href.lastIndexOf("/") + 1);
-}
-
-async function fetchShowtimesOf(showId: string): Promise<ShowtimeJson[]> {
-    const response = await fetch(`https://www.pathe.fr/api/show/${showId}/showtimes/cinema-pathe-rennes/2026-10-25?language=fr`)
-    if (response.ok) {
-        return await response.json() as ShowtimeJson[];
-    } else {
-        return [];
-    }
-}
-
-
-/* Exemple :
-{
-  "time": "2026-10-25 17:10:00",
-  "version": "vost",
-  "tags": [
-  	"DEFAULT",
-  	"GRETA",
-  	"pmr"
-  ],
-  "status": "available",
-  "reservabilityStart": "2025-09-22T09:52:44+02:00",
-  "reservabilityEnd": "2026-10-25T17:30:00+01:00",
-  "isMovie": true,
-  "refCmd": "https://s.pathe.fr/fr/V3351S159729/booking",
-  "auditoriumName": "8",
-  "auditoriumCapacity": "130",
-  "endTime": "2026-10-25 19:03:00",
-  "specialShowtimeDetails": null
-}
- */
-interface ShowtimeJson {
-    time: string;
-}
 
 function addDeleteButtonFor(filmDiv: Element): void {
     const existingButton = filmDiv.querySelector('button[type="button"][data-disabled="false"]');
