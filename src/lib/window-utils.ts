@@ -18,3 +18,14 @@ export function getOrPromptString(name: string, message: string, errorProvider: 
     GM_setValue(name, value)
     return value;
 }
+
+export function onUrlChange(callback: (url: URL) => void): void {
+    let lastUrl = location.href;
+    const nav = (window as any).navigation; // types parfois absents de TypeScript
+
+    nav.addEventListener('currententrychange', () => {
+        if (location.href === lastUrl) return;
+        lastUrl = location.href;
+        callback(new URL(lastUrl));
+    });
+}
