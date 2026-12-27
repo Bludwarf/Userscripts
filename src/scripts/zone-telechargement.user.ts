@@ -1,6 +1,7 @@
 // ==UserScript==
 // @description  Ajoute la liste des fichiers déjà téléchargés
 // @match        https://www.zone-telechargement.press/*
+// @match        https://www.zone-telechargement.vin/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=zone-telechargement.press
 // @grant        GM_getValue
 // @grant        GM_setValue
@@ -91,6 +92,19 @@ export function insertButton() {
     });
 }
 
+function insertDebridLinks() {
+    const corps = document.querySelector('.corps');
+    corps.insertAdjacentHTML('beforeend', `
+<h2 style="font-size: 12pt"><b><center>Autres liens :</center></b></h2>
+<div id="news-id-23557" style="display:inline;text-align:center;">
+    <center>
+        <div class="postinfo">
+            <b><a rel="external nofollow" target="_blank" href="https://real-debrid.com/">real-debrid.com</a></b><br>
+        </div>
+    </center>
+</div>`);
+}
+
 // Auto-exécution uniquement en environnement réel (navigateur/Tampermonkey)
 // `module` n'existe pas dans le bundle IIFE final, mais existe sous Jest (CommonJS)
 if (typeof module === 'undefined') {
@@ -102,5 +116,7 @@ if (typeof module === 'undefined') {
         const downloadedFiles = parseDownloadFiles(downloadedFilesRawList);
         insertMatchingList(downloadedFiles);
     }
+
+    insertDebridLinks();
 
 }
